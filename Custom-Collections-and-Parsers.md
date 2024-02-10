@@ -1,11 +1,11 @@
-These are a set of tools that allow you work with different content types. Have you created a Custom Collection? Add it here.
+These are a set of tools that allow you to work with different content types. Have you created a Custom Collection? Add it here.
 
 ## Maintained Custom Collections
 
 <!-- Create a new extension in the following format
 
 ### [My Extension](https://example.com) by [GitHub Username](https://github.com/example)
-A Brief Description of your plugins functionality. Be sure to include a sample of what the code looks like and maybe a gif of the end result
+A Brief Description of the functionality of your plugin. Be sure to include a sample of what the code looks like and maybe a gif of the end result
 
 -->
 
