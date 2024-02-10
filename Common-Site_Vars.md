@@ -6,7 +6,7 @@ For how to best add your settings, visit the [Getting Started - Simple Site Layo
 ```python
 site_vars = {
     "NAVIGATION": [
-        # Use a list of dictionary or objects that can be iterated through and accessed with
+        # Use a list of dictionaries or objects that can be iterated through and accessed with
         # {% for link in NAVIGATION %}
         # <a href="{{link.url}}">{{link.text}}</a>
         {
