@@ -1,6 +1,6 @@
 # The Render Engine Wiki
 
-This wiki shares links to information around Render Engine.
+This wiki shares links to information about Render Engine.
 
 ## Links
 - [Docs](https://render-engine.readthedocs.io/en/latest/) 📝 - Learn how to deploy your site with Render Engine
